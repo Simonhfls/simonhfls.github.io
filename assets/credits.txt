@@ -1,0 +1,33 @@
+Ruochen Chen | Publication figures and fonts
+
+PolyFit (3DV 2026)
+Ruochen Chen, Thuy Tran and Shaifali Parashar
+https://arxiv.org/abs/2601.05035
+https://shaifaliparashar.github.io/images/poly.jpg
+
+FNOPT (WACV 2026)
+Ruochen Chen, Thuy Tran and Shaifali Parashar
+https://arxiv.org/abs/2512.05762
+https://shaifaliparashar.github.io/images/fnopt.jpg
+
+Image-Guided Shape-from-Template (ICCV 2025)
+Thuy Tran, Ruochen Chen and Shaifali Parashar
+https://arxiv.org/abs/2507.22699
+https://github.com/dvthuytran/nsft/blob/main/assets/nsft_teaser.jpeg
+
+GAPS (3DV 2024)
+Ruochen Chen, Liming Chen and Shaifali Parashar
+https://arxiv.org/abs/2312.01490
+https://shaifaliparashar.github.io/images/gaps.png
+
+DEKR-SPrior (Plant Phenomics, 2024)
+Figure 1, © 2024 Jingjing He et al. Licensed under CC BY 4.0.
+https://doi.org/10.34133/plantphenomics.0198
+https://creativecommons.org/licenses/by/4.0/
+
+The figures are presented as WebP thumbnails. Some are resized or cropped.
+
+Inter and Newsreader are distributed under the SIL Open Font License 1.1.
+https://github.com/rsms/inter
+https://github.com/productiontype/Newsreader
+Bundled license files: fonts/inter-OFL.txt and fonts/newsreader-OFL.txt
